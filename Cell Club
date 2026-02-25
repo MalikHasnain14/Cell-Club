@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechAccess - Premium Mobile, Computer & Laptop Accessories</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +1 (555) 123-4567</span>
+                    <span><i class="fas fa-envelope"></i> support@techaccess.com</span>
+                </div>
+                <div class="top-bar-links">
+                    <a href="#">Track Order</a>
+                    <a href="#">Help</a>
+                    <a href="#">Language</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-laptop"></i>
+                        <span>Tech<span class="highlight">Access</span></span>
+                    </a>
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for accessories..." id="searchInput">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="wishlist">
+                        <a href="#"><i class="far fa-heart"></i><span class="badge">0</span></a>
+                    </div>
+                    <div class="cart">
+                        <a href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge" id="cartCount">0</span>
+                        </a>
+                    </div>
+                    <div class="user-account">
+                        <a href="#"><i class="far fa-user"></i></a>
+                        <div class="account-dropdown">
+                            <a href="#">My Account</a>
+                            <a href="#">Orders</a>
+                            <a href="#">Wishlist</a>
+                            <a href="#">Login</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">Mobile Accessories <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="products.html?category=phone-cases">Phone Cases & Covers</a></li>
+                        <li><a href="products.html?category=screen-protectors">Screen Protectors</a></li>
+                        <li><a href="products.html?category=chargers">Chargers & Cables</a></li>
+                        <li><a href="products.html?category=power-banks">Power Banks</a></li>
+                        <li><a href="products.html?category=audio">Audio Accessories</a></li>
+                        <li><a href="products.html?category=car-accessories">Car Accessories</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">Computer Accessories <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="products.html?category=keyboards">Keyboards</a></li>
+                        <li><a href="products.html?category=mice">Mice & Mousepads</a></li>
+                        <li><a href="products.html?category=monitors">Monitor Accessories</a></li>
+                        <li><a href="products.html?category=audio">Audio Equipment</a></li>
+                        <li><a href="products.html?category=storage">Storage Devices</a></li>
+                        <li><a href="products.html?category=cables">Cables & Hubs</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">Laptop Accessories <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="products.html?category=laptop-bags">Laptop Bags & Cases</a></li>
+                        <li><a href="products.html?category=laptop-stands">Laptop Stands</a></li>
+                        <li><a href="products.html?category=cooling-pads">Cooling Pads</a></li>
+                        <li><a href="products.html?category=docking-stations">Docking Stations</a></li>
+                        <li><a href="products.html?category=replacement-parts">Replacement Parts</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="products.html" class="nav-link">All Products</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Brands</a></li>
+                <li class="nav-item"><a href="#" class="nav-link sale">Sale</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="hero-tag">New Collection</span>
+                        <h1>Premium Tech Accessories</h1>
+                        <p>Enhance your digital life with our curated selection of high-quality accessories for all your devices.</p>
+                        <div class="hero-buttons">
+                            <a href="products.html" class="btn btn-primary">Shop Now</a>
+                            <a href="#" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600" alt="Tech Accessories">
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(135deg, #2d3436 0%, #000000 100%);">
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="hero-tag">Up to 40% Off</span>
+                        <h1>Wireless Freedom</h1>
+                        <p>Discover our range of wireless chargers, headphones, and peripherals for a clutter-free workspace.</p>
+                        <div class="hero-buttons">
+                            <a href="products.html?category=wireless" class="btn btn-primary">Explore Wireless</a>
+                            <a href="#" class="btn btn-secondary">View Deals</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Wireless Accessories">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="slider-nav prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-nav next"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <div class="feature-content">
+                        <h4>Free Shipping</h4>
+                        <p>On orders over $50</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="feature-content">
+                        <h4>Secure Payment</h4>
+                        <p>100% protected</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-undo"></i>
+                    <div class="feature-content">
+                        <h4>30-Day Returns</h4>
+                        <p>Easy returns</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <div class="feature-content">
+                        <h4>24/7 Support</h4>
+                        <p>Dedicated support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by Category</h2>
+                <p>Find the perfect accessories for your devices</p>
+            </div>
+            <div class="categories-grid">
+                <a href="products.html?category=phone-cases" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Phone Cases</h3>
+                    <span>150+ Products</span>
+                </a>
+                <a href="products.html?category=chargers" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Chargers</h3>
+                    <span>200+ Products</span>
+                </a>
+                <a href="products.html?category=keyboards" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-keyboard"></i>
+                    </div>
+                    <h3>Keyboards</h3>
+                    <span>80+ Products</span>
+                </a>
+                <a href="products.html?category=mice" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mouse"></i>
+                    </div>
+                    <h3>Mice</h3>
+                    <span>95+ Products</span>
+                </a>
+                <a href="products.html?category=audio" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Audio</h3>
+                    <span>120+ Products</span>
+                </a>
+                <a href="products.html?category=laptop-bags" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Laptop Bags</h3>
+                    <span>65+ Products</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <div class="section-tabs">
+                    <button class="tab-btn active" data-category="all">All</button>
+                    <button class="tab-btn" data-category="mobile">Mobile</button>
+                    <button class="tab-btn" data-category="computer">Computer</button>
+                    <button class="tab-btn" data-category="laptop">Laptop</button>
+                </div>
+            </div>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            <div class="view-all">
+                <a href="products.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="banner-content">
+                <div class="banner-text">
+                    <span class="banner-tag">Limited Time Offer</span>
+                    <h2>Premium Wireless Bundle</h2>
+                    <p>Get 30% off on selected wireless accessories when you buy together. Includes wireless charger, earbuds, and mouse.</p>
+                    <a href="products.html?category=wireless" class="btn btn-primary">Shop the Bundle</a>
+                </div>
+                <div class="banner-image">
+                    <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=500" alt="Wireless Bundle">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <h2>New Arrivals</h2>
+                <p>Check out our latest additions</p>
+            </div>
+            <div class="products-grid" id="newArrivals">
+                <!-- New products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands
